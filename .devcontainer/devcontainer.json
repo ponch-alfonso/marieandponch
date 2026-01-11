@@ -1,0 +1,41 @@
+{
+	"name": "Marie and Ponch Dev",
+	"dockerComposeFile": "../docker-compose.yml",
+	"service": "marieandponch-dev-env",
+	"workspaceFolder": "/code",
+	
+	// Features to add to the dev container
+	"features": {},
+	
+	// Configure tool-specific properties
+	"customizations": {
+		"vscode": {
+			// Set *default* container specific settings.json values on container create
+			"settings": {
+				"terminal.integrated.defaultProfile.linux": "zsh"
+			},
+			
+			// Add the IDs of extensions you want installed when the container is created
+			"extensions": [
+				"svelte.svelte-vscode",
+				"dbaeumer.vscode-eslint",
+				"esbenp.prettier-vscode",
+				"bradlc.vscode-tailwindcss"
+			]
+		}
+	},
+	
+	// Use 'forwardPorts' to make a list of ports inside the container available locally
+	"forwardPorts": [4000, 5001, 8081, 9099, 4173],
+	
+	// Use 'postCreateCommand' to run commands after the container is created
+	// "postCreateCommand": "cd my-app && npm install",
+	
+	// Comment out to connect as root instead. More info: https://aka.ms/vscode-remote/containers/non-root
+	// "remoteUser": "devuser",
+	
+	// Override remote environment variables
+	"remoteEnv": {
+		"VSCODE_SERVER_DATA_DIR": "/home/devuser/.vscode-server"
+	}
+}

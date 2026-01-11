@@ -1,0 +1,28 @@
+services:
+  marieandponch-dev-env:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      - NODE_ENV=development      
+    image: marieandponch-dev-env
+    container_name: marieandponch-dev
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+    ports:
+      - "4000:4000" # Firebase UI Emulator
+      - "5001:5000" # Firebase Hosting Emulator
+      - "8081:8081" # Firebase Firestore Emulator
+      - "9099:9099" # Firebase Auth Emulator
+      # - "4000:4000" # Firebase Cloud Functions Emulator
+      - "5173:5173" # SvelteKit Dev Server
+    volumes:
+      - .:/code
+    working_dir: /code
+    # command: sh -c "npm install && tail -f /dev/null"
+    command: sh -c "tail -f /dev/null"
+
+# Named volumes
+volumes:
+  node_modules:
