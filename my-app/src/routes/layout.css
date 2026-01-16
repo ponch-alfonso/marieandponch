@@ -1,3 +1,28 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
+
+/* Custom Fonts */
+@font-face {
+	font-family: 'Le Jour Script';
+	src: url('/fonts/Le%20Jour%20Script%20Personal%20Use%20Only.otf') format('opentype');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'La Luxe Serif';
+	src: url('/fonts/LaLuxes-regular.otf') format('opentype');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Boheme Floral';
+	src: url('/fonts/Boheme%20Floral.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
