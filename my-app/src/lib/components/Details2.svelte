@@ -4,9 +4,9 @@
 	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
 </svelte:head>
 
-<div class="h-full w-full flex items-center justify-center text-center overflow-y-auto py-8 px-4">
+<div class="w-full flex items-center justify-center text-center overflow-y-auto py-8 px-4">
 	<div class="w-full max-w-4xl">
-		<div class="pb-4">
+		<div class="pb-2">
 			<p class="title">
 				The nuptials of
       </p>
@@ -14,11 +14,11 @@
 				alfonso-delos reyes
       </p>
 		</div>
-		<div class="pb-4">
+		<div class="pb-2">
 			<p class="section-header">
 				With the blessing of our parents,
 			</p>
-      <div class="flex gap-8 justify-center">
+      <div class="flex gap-8 justify-center keep-columns">
         <div class="text-right w-64">
           <p class="normal-text">Parents of the Groom</p>
           <p class="normal-text">Dr. Alejandro B. Alfonso</p>
@@ -32,7 +32,7 @@
       </div>
 		</div>
 
-		<div class="pb-4">
+		<div class="pb-2">
 			<p class="section-header">
 				To stand as witnesses as we exchange our vows
       </p>
@@ -58,7 +58,7 @@
 
 		<div class="pb-4">
 			<p class="section-header">To assist us with our needs</p>
-			<div class="flex gap-8 justify-center">
+			<div class="flex gap-8 justify-center keep-columns">
 				<div class="text-right w-64">
 					<p class="section-sub-header">BEST MAN</p>
 					<p class="normal-text">Mr. Alexis Leandro Alfonso</p>
