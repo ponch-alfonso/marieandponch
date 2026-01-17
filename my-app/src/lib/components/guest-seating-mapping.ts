@@ -15,7 +15,7 @@ export const GUEST_MAP = new Map<string, GuestValue>([
   ["Jaun", { names: ["Jaun"], seats: 1 }],
   ["Clang", { names: ["Clang"], seats: 1 }],
   ["DabidskiAndStephy", { names: ["Dabidski", "Stephy"], seats: 2 }],
-  ["SamAndGelli", { names: ["Sam", "Gelli"], seats: 2 }],
+  ["SamAndGellie", { names: ["Sam", "Gellie"], seats: 2 }],
   ["Ed", { names: ["Ed"], seats: 1 }],
   ["Ebs", { names: ["Ebs"], seats: 1 }],
   ["Jemma", { names: ["Jemma"], seats: 1 }],

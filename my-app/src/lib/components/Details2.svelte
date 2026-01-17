@@ -83,7 +83,7 @@
 				<p class="normal-text">Atty. Maydelene Delos Reyes</p>
 			</div>
 			<div class="pb-2">
-				<p class="section-sub-header">Coin Sponsors</p>
+				<p class="section-sub-header">Cord Sponsors</p>
 				<p class="normal-text">Engr. Anghelo Mauricio</p>
 				<p class="normal-text">Ms. Marison Kyle Delos Reyes</p>
 			</div>
